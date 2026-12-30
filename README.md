@@ -9,9 +9,9 @@ Desarrollador full-stack en Galicia. Trabajo con Vue, React, TypeScript, Java Sp
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://diego-trigo-iglesias.github.io/casa-3d/"><img src="https://diego-trigo-iglesias.github.io/portfolio/projects/casa-3d.webp" alt="Salón en 3D dentro del editor, con el catálogo de muebles a la derecha"></a>
+      <a href="https://diego-trigo-iglesias.github.io/casa-3d/"><img src="https://diego-trigo-iglesias.github.io/portfolio/projects/casa-3d.webp" alt="Salón en 3D dentro del editor, con los colores y materiales del sofá a la derecha"></a>
       <br><b><a href="https://github.com/Diego-Trigo-Iglesias/casa-3d">Casa 3D</a></b>
-      <br>Convierte la foto de una habitación en una sala 3D para decorarla con 62 piezas, con Three.js y TypeScript. La foto no sale del navegador y los muebles se generan con código.
+      <br>Convierte la foto de una habitación en una sala 3D para decorarla con 66 piezas, 9 materiales y 16 estampados, con Three.js y TypeScript. La foto no sale del navegador y los muebles se generan con código.
     </td>
     <td width="50%" valign="top">
       <a href="https://diego-trigo-iglesias.github.io/Motor-RPG.net/"><img src="https://diego-trigo-iglesias.github.io/portfolio/projects/motor-rpg.webp" alt="Combate por turnos en pixel art entre un héroe y un goblin"></a>
