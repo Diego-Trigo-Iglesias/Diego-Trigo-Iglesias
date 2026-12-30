@@ -9,7 +9,7 @@ Desarrollador full-stack en Galicia. Trabajo con Vue, React, TypeScript, Java Sp
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://diego-trigo-iglesias.github.io/casa-3d/"><img src="https://diego-trigo-iglesias.github.io/portfolio/projects/casa-3d.webp" alt="Salón en 3D dentro del editor, con los colores y materiales del sofá a la derecha"></a>
+      <a href="https://diego-trigo-iglesias.github.io/casa-3d/"><img src="https://diego-trigo-iglesias.github.io/portfolio/projects/casa-3d.webp" alt="Portada de Casa 3D: qué se puede hacer a la izquierda y un salón en 3D visto desde fuera a la derecha"></a>
       <br><b><a href="https://github.com/Diego-Trigo-Iglesias/casa-3d">Casa 3D</a></b>
       <br>Convierte la foto de una habitación en una sala 3D para decorarla con 66 piezas, 9 materiales y 16 estampados, con Three.js y TypeScript. La foto no sale del navegador y los muebles se generan con código.
     </td>
