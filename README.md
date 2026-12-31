@@ -19,6 +19,14 @@ Desarrollador full-stack en Galicia. Trabajo con Vue, React, TypeScript, Java Sp
       <br>Un RPG por turnos en pixel art, hecho en C#. Raylib en escritorio y Blazor WebAssembly en el navegador.
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://diego-trigo-iglesias.github.io/digital-rose/"><img src="https://diego-trigo-iglesias.github.io/portfolio/projects/digital-rose.webp" alt="Rosa de 59.338 glifos rosas con tallo y hojas verdes; arriba, botones para elegir rosa, lirio, girasol o tulipán"></a>
+      <br><b><a href="https://github.com/Diego-Trigo-Iglesias/digital-rose">Digital Rose</a></b>
+      <br>Cuatro flores de 59.338 glifos que nacen de la tierra y florecen en tiempo real. WebGL2 puro y shaders propios, sin frameworks ni audio: elige entre rosa, lirio violeta, girasol y tulipán.
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## Más proyectos
