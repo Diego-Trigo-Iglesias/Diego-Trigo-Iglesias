@@ -21,9 +21,9 @@ Desarrollador full-stack en Galicia. Trabajo con Vue, React, TypeScript, Java Sp
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://diego-trigo-iglesias.github.io/digital-garden/"><img src="https://diego-trigo-iglesias.github.io/portfolio/projects/digital-garden.webp" alt="Rosa de 59.338 glifos rosas con tallo y hojas verdes; arriba, botones para elegir entre siete flores"></a>
+      <a href="https://diego-trigo-iglesias.github.io/digital-garden/"><img src="https://diego-trigo-iglesias.github.io/portfolio/projects/digital-garden.webp" alt="Rosa de 59.338 glifos rosas con tallo y hojas verdes; arriba, botones para elegir entre ocho flores"></a>
       <br><b><a href="https://github.com/Diego-Trigo-Iglesias/digital-garden">Digital Garden</a></b>
-      <br>Siete flores de 59.338 glifos que nacen de la tierra y florecen en tiempo real. WebGL2 puro y shaders propios, sin frameworks ni audio: elige entre rosa, lirio violeta, girasol, tulipán, peonía, margarita y amapola.
+      <br>Ocho flores de 59.338 glifos que nacen de la tierra y florecen en tiempo real. WebGL2 puro y shaders propios, sin frameworks ni audio: elige entre rosa, lirio violeta, girasol, tulipán, peonía, margarita, amapola y gerbera.
     </td>
     <td width="50%" valign="top"></td>
   </tr>
